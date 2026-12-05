@@ -10,7 +10,6 @@ def main() -> None:
     path = "/output/entry.txt"
     with open(path, "w", encoding="utf-8") as handle:
         handle.write(LINE + "\n")
-    os.chmod("/output", 0o755)
     os.chmod(path, 0o644)
 
 
